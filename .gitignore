@@ -1,0 +1,20 @@
+# Credenciales y configs sensibles
+*.env
+*credentials*
+*secret*
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporales
+*.tmp
+*.log
+*.zip
+*.DS_Store
+
+# Node (por si usas herramientas de diagramas)
+node_modules/
